@@ -1,0 +1,16 @@
+{
+  "articles": [
+    {
+      "id": "1",
+      "title": "Example: how to write an app review",
+      "desc": "Replace this sample with your own app review.",
+      "body": "Write the review in your own words.\n\nSecond paragraph: what the app does.\n\nThird paragraph: tips for using it.",
+      "category": "App Reviews",
+      "date": "2026-12-14",
+      "image": "",
+      "link": "https://play.google.com/store/apps/details?id=com.example.app",
+      "linkLabel": "Download on Google Play",
+      "sponsored": false
+    }
+  ]
+}
