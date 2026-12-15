@@ -54,3 +54,15 @@
       "linkLabel": "Install",
       "sponsored": false
     }
+{
+      "id": "HC5",
+      "title": "Hidden Camera Detector",
+      "desc": "Scan rooms using your phone's magnetic sensor and camera scan tool.",
+      "body": "Hidden Camera Detector uses your device's built-in magnetometer to measure nearby magnetic readings and alert you to sudden spikes when moved near fixtures, mirrors, or electronics.\n\n• Magnetometer Scan: Requires a phone with a magnetic sensor; move the device slowly near suspect areas and visually check for any lens if an alert triggers.\n• Camera & IR Scan: Helps spot bright reflections or infrared light on screen; close other background camera apps if the scanner lags.\n• Manual Check Needed: Sensor alerts can still react to metal or electronics, so always inspect items visually with your own eyes.",
+      "category": "Tech Tips",
+      "date": "2026-10-31",
+      "image": "https://estifx-hub.github.io/5839374915478426930.jpg",
+      "link": "YOUR_LINK_HERE",
+      "linkLabel": "Download App",
+      "sponsored": false
+    }
