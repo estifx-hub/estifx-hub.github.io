@@ -30,3 +30,15 @@
     }
   ]
 }
+{
+      "id": "EM3",
+      "title": "imo: HD Video Calls & Chat",
+      "desc": "Make smooth video calls and send messages even on slow or low-data networks.",
+      "body": "imo is a fast calling and messaging app designed to stay connected over WiFi, 2G, 3G, 4G, and 5G networks.\n\n• Clear audio and video calls with low data usage\n• Group video rooms and quick media sharing\n• Works across mobile and desktop devices",
+      "category": "App Reviews",
+      "date": "2026-12-15",
+      "image": "https://estifx-hub.github.io/5839374915478426917.jpg",
+      "link": "https://play.google.com/store/apps/details?id=com.imo.android.imoim",
+      "linkLabel": "Get imo App",
+      "sponsored": false
+    }
