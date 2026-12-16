@@ -1,36 +1,18 @@
 {
   "articles": [
     {
-      "id": "1",
-      "title": "Example: how to write an app review",
-      "desc": "Replace this sample with your own app review.",
-      "body": "Write the review in your own words.\n\nSecond paragraph: what the app does.\n\nThird paragraph: tips for using it.",
-      "category": "App Reviews",
-      "date": "2026-12-14",
-      "image": "",
-      "link": "https://play.google.com/store/apps/details?id=com.example.app",
-      "linkLabel": "Download on Google Play",
-      "sponsored": false
-    }
-  ]
-}
-{
-  "articles": [
-    {
-      "id": "1",
+      "id": "JC1",
       "title": "Best free call 📞 Application",
       "desc": "FCC Unlimited international calling. Enjoy worldwide eSIM mobile & WiFi VoIP calls.",
       "body": "FCC Unlimited international calling. Enjoy worldwide eSIM mobile & WiFi VoIP calls.\n\n*Completely FREE CALL\n*Free global phone call\n\nJusCall is a FREE, SECURE, and STABLE international calling app that offers completely FREE local and international calls with superior crystal-clear audio. Download this VoIP calling app and just enjoy free calls worldwide to any mobile & landline via WiFi or 3G/4G/5G cellular data.\n\nWHY USE JUSCALL:\n\nFREE international calls\n\nJusCall supports completely free calls to any mobile/fixed phone number to more than 230 countries and regions.\n\nJusCall makes it available to make phone calls from any device with a network (tablet, computer, etc.), which helps you make calls when traveling abroad. JusCall allows you to make free international calls to anyone in the world, even if your friends do not have an Internet connection.\n\nHigh sound quality\n\nVoice calls are transmitted on JusCall's high-quality dedicated VoIP network. With high-definition voice technology, JusCall provides phone call services with higher clarity. Free calls are no longer of low quality! With JusCall, you can make calls even in the case of poor cellular phone reception.\n\n100% free calls\n\nUnbeatable pay-as-you-go rates. JusCall does not need you to have cell minutes. We provide 100% Free global phone calls.\n\nDownload only once\n\nEven if your contact does not have JusCall installed, you can directly dial the phone number for free.\n\n*JusCall utilizes Internet call (WiFi call, IP call, or VoIP call), which requires a data connection.\n*Unlike international calling cards, JusCall does not use your cell minutes.\n*Data charges may apply. Check with your carrier for details.\n\nWe are constantly working hard on making JusCall perfect and optimizing your experience. Please feel free to email us with any questions/suggestions/problems or just say hi. We would love to hear from you. If you enjoy any feature of JusCall, please rate us ★★★★★ on Google Play. We hope you enjoy JusCall and invite your friends to join us.\n\nThanks for your support!",
       "category": "App Reviews",
       "date": "2026-07-17",
       "image": "https://estifx-hub.github.io/5839374915478426908.jpg",
-      "link": "YOUR_TRACKING_OR_PLAY_STORE_LINK_HERE",
+      "link": "",
       "linkLabel": "Get Free Call Application",
       "sponsored": false
-    }
-  ]
-}
-{
+    },
+    {
       "id": "EM3",
       "title": "imo: HD Video Calls & Chat",
       "desc": "Make smooth video calls and send messages even on slow or low-data networks.",
@@ -41,20 +23,20 @@
       "link": "https://play.google.com/store/apps/details?id=com.imo.android.imoim",
       "linkLabel": "Get imo App",
       "sponsored": false
-    }
-{
+    },
+    {
       "id": "TS4",
       "title": "TSS TUNNEL",
       "desc": "Explore online business ideas and tunneling tools for digital connectivity.",
       "body": "SDD_In today's hyper-connected world, launching an online business is more appealing than ever. Whether you're looking to escape the 9-to-5 grind or tap into a rising market trend, the internet provides countless opportunities for creative entrepreneurs. Below are some of the most promising online business ideas that can thrive in the current digital environment:\n\nE-Commerce Ventures\nOnline retail continues to boom, opening doors for anyone eager to build a digital storefront. Platforms like Shopify, Etsy, and WooCommerce make it easy to launch an online store—whether you're selling custom-made goods or niche products. Success in this space often hinges on product uniqueness, excellent user...\n\noffering virtual coaching or consulting can be highly rewarding. Tools such as Zoom for meetings, Teachable for courses, and social media for outreach make it simple to connect with a global audience.\n\nDigital Marketing Services\nCompanies of all sizes are investing heavily in online marketing. If you've got skills in SEO, content creation, social media, or PPC ads, offering digital marketing services can become a solid income stream. Both agencies and solo freelancers thrive by boosting their clients' online reach.\n\nAffiliate Marketing\nThis model allows you to earn commissions by promoting other companies' products. By building a blog, website, or social presence around a specific niche, you can attract interested buyers. A strong grasp of SEO and content strategy is essential for success in affiliate marketing.\n\nDropshipping Businesses\nWith dropshipping, you sell products without handling inventory. Suppliers manage the packaging and shipping, while you focus on sales and customer support. Choosing high-demand niche products and reliable suppliers is key.\n\nContent Creation\nBloggers, YouTubers, podcasters, and influencers can generate revenue through ads, sponsorships, merch, and more. To succeed, focus on consistently delivering...\n\nengaging content and diversifying your income streams.\n\nSaaS (Software as a Service)\nTech-savvy entrepreneurs can develop software solutions and offer them via subscription models. Identifying a clear problem and building an intuitive, scalable app is crucial. Hosting platforms like AWS and Google Cloud support rapid growth.\n\nOnline Fitness & Wellness\nVirtual training has surged, making it a great time to offer fitness coaching, yoga sessions, or nutrition plans. Apps like Trainerize and platforms like Instagram or TikTok help you reach and retain clients.\n\nFreelance Services\nFreelancing offers flexibility and allows you to monetize skills like writing, design, or web development. Sites like Upwork, Fiverr, and Freelancer connect you with clients looking for remote expertise.\n\nVirtual Assistance\nBusinesses increasingly rely on virtual assistants to handle tasks like admin work, customer support, or social media. Niche-specific VA services can become scalable, efficient alternatives to traditional staff.\n\nThe digital world is packed with possibilities",
-      "category": "App Review",
+      "category": "App Reviews",
       "date": "2026-03-24",
       "image": "https://estifx-hub.github.io/5839374915478426925.jpg",
-      "link": "YOUR_LINK_HERE",
+      "link": "",
       "linkLabel": "Install",
       "sponsored": false
-    }
-{
+    },
+    {
       "id": "HC5",
       "title": "Hidden Camera Detector",
       "desc": "Scan rooms using your phone's magnetic sensor and camera scan tool.",
@@ -62,7 +44,9 @@
       "category": "Tech Tips",
       "date": "2026-10-31",
       "image": "https://estifx-hub.github.io/5839374915478426930.jpg",
-      "link": "YOUR_LINK_HERE",
+      "link": "",
       "linkLabel": "Download App",
       "sponsored": false
     }
+  ]
+}
